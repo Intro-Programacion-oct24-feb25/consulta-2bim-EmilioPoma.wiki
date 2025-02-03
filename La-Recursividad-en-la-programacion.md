@@ -1,5 +1,6 @@
-# La recursividad:
 ### Nombre: Emilio Poma
+# La recursividad:
+
 
 El termino recursividad hace referencia a una función o procedimiento la cual posee la capacidad de llamarse así misma de manera repetida hasta cumplir con una condición especifica. El proceso de usa esencialmente para computaciones repetidas en las que cada acción se determinan mediante el resultado anterior. De esta manera se pueden escribir muchos problemas iterativos.
 
