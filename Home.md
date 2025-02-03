@@ -36,6 +36,9 @@ La recursividad se puede llegar a aplicar en diversas áreas de la programación
 
 ## BIBLIOGRAFÍA: 
 Programarya. (n.d.). Recursividad en programación: Aprende con ejemplos. Recuperado de https://www.programarya.com/Cursos/C++/Estructuras-de-Control/Recursividad
+
 Morales, J. I. S. (s/f). Recursividad. Ugr.es. Recuperado el 2 de febrero de 2025, de https://ccia.ugr.es/~jfv/ed1/c/cdrom/cap6/cap66.htm
+
 Platzi. (n.d.). Curso de Fundamentos de Programación. Recuperado de https://platzi.com/cursos/programacion-basica/
+
 Matesfacil. (n.d.). Recursividad en matemáticas. Recuperado de https://www.matesfacil.com/recursividad/recursividad.html
